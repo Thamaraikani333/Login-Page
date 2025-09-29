@@ -1,0 +1,212 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    font-family: 'Roboto',sans-serif;
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    height: 100vh;
+    width: 100%;
+    background: url("./download__1_-removebg-preview.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: rgb(16, 72, 72);
+}
+.navbar{
+    height: 80px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    margin-right: 100px;
+    margin-left: 100px;
+    color: snow;
+    /* border: 2px solid white; */
+    padding-top: 10px;
+    padding: 10px;
+}
+.navbar .logo{
+    cursor: pointer;
+}
+.logo p{
+    font-size: 13px
+}
+.logo h1:hover{
+    color: #1EB2A6;
+}
+.time div, .call div{
+    display: inline-block;
+    margin-left: 10px;
+}
+.time i, .call i{
+    font-size: 35px;
+    
+}
+.time div p, .call div p{
+    font-size: 15px;
+    line-height: 1.5;
+}
+.social-icon i {
+    
+    padding: 10px;
+    color: #ffffff;
+    border-radius: 50%;
+    font-size: 35px;
+    margin-inline: 10px;
+    transition: 0.3s;
+}
+.social-icon i:hover{
+    color: #1EB2A6;
+}
+
+.navbar2{
+    background-color: rgba(255, 255, 255, 0.097);
+    height: 70px;
+    width: 90%;
+    margin-inline: auto;
+    margin-top: 5px;
+    position: relative;
+}
+.navbar2 ul{
+    display: inline-block;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: 500;
+}
+.navbar2 li{
+    display: inline-block;
+    padding: 10px;
+    color: snow;
+}
+.navbar2 li:hover{
+    color: yellow;
+}
+.navbar2 button{
+    position: absolute;
+    right: 0;
+    height: 100%;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: #1eb2a6;
+    border: none;
+    outline: none;
+    width: 300px;
+    color: snow;
+
+}
+.navbar2 button:hover{
+    color: yellow;
+}
+
+
+.hero-section{
+    /* border: 2px solid white; */
+    width: 30%;
+    margin-top: 100px;
+    margin-left: 100px;
+    color: snow;
+    padding: 10px;
+}
+.hero-section h1{
+    font-size: 30px;
+    margin-block: 20px;
+    font-weight: 900;
+}
+.hero-section p{
+    font-size: 15px;
+}
+.btn button{
+    padding: 15px 30px;
+    margin-top: 20px;
+    background-color: #1eb2a6;
+    color: snow;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s ease-in;
+}
+.btn button:nth-child(2){
+    background-color: snow;
+    color: #1EB2A6;
+}
+.btn button i{
+    margin-left: 10px;
+}
+.btn button:hover{
+    background-color: snow;
+    color: #1EB2A6;
+}
+
+
+.about{
+    background-color: #F8F8F8;
+    position: relative;
+}
+.about img{
+    width: 45%;
+    height: 500px;
+    background-color: #63636354;
+}
+.about2{
+    /* border: 2px solid green; */
+    width: 55%;
+    display: inline-block;
+    position: absolute;
+    top: 30px;
+    padding: 30px 40px;
+    background-color: #ffffff;
+}
+.about2 p:nth-child(1){
+    font-size: 15px;
+    text-transform: uppercase;
+    color: green;
+}
+.about2 h1{
+    font: size 40px;
+    color: #323232;
+    margin-block: 20px;
+}
+.about-box{
+    /* border:  2px solid red; */
+    padding: 10px 20px;transition: 00.3s ease-in;
+    position: relative;
+    margin-top: 20px;
+    background-color: rgb(217, 219, 219);
+}
+.about-box:hover{
+    color: #F8F8F8;
+    background-color: #1EB2A6;
+}
+.about-box div{
+    display: inline-block;
+    /* border:  2px solid red; */
+    width: 85%;
+    padding: 15px;
+}
+.about-box div h3{
+    color: #323232;
+    margin-block: 10px;
+}
+.about-box div p{
+    color: #636363;
+    font-weight: 500;
+    line-height: 1.4;
+    font-size: 13px;
+}
+.about-box i{
+    margin-right: 10px;
+    font-size: 50px;
+    color: #1EB2A6; 
+    position: relative;
+    margin-bottom: -60px;
+}
+.about-box:hover i,.about-box:hover h3,.about-box:hover p{
+    color: #F8F8F8;
+}
+
+
+

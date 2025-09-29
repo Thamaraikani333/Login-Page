@@ -1,0 +1,100 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Sirivennela&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Sirivennela&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgba(222, 127, 175, 0.603);
+}
+.main{
+    background-color: rgba(135, 27, 27, 0.9);
+    width: 95%;
+    margin: 30px;
+    margin-right: 5px;
+    height: 93vh;
+}
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 70px;
+    border: 2px solid snow;
+}
+.logo{
+    color: aliceblue;
+}
+
+.logo:hover{
+    color: yellow;
+}
+.nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+.nav a{
+    text-decoration: none;
+    padding-right: 20px;
+    font-size: 25px;
+    color: aliceblue;
+}
+.nav a:hover{
+    color: yellow;
+}
+.nav a:active{
+    color: rgb(204, 36, 98);
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    line-height: 1.5;
+    padding: 20px;
+}
+.content .cont1{
+    /* border: 2px solid snow; */
+    height: 300px;
+    width: 500px;
+    margin: 30px;
+    padding: 90px;
+}
+.content .cont1 .para1{
+    font-family: 'Sirivennela', Courier, monospace;
+    font-size: 45px;
+    font-weight: 700;
+    color: rgb(239, 117, 18);
+}
+.content .cont1 .para2{
+    font-size: 30px;
+    color: snow;
+    padding: 3px;
+}
+.content .cont1 .para3{
+    font-size: 20px;
+    color: snow;
+    font-family:  sans-serif;
+    font-weight: 200;
+}
+.content .cont1 .btn{
+    border-radius: 20px;
+    font-size: 20px;
+    padding: 10px;
+    margin: 15px;
+    border: none;
+}
+.content .cont1 .btn1{
+    background-color: rgb(239, 117, 18);
+}
+.content .cont1 .btn1:hover{
+    background-color: aliceblue;
+    cursor: pointer;
+}
+.content .contimg{
+    /* border: 2px solid snow; */
+    height: 500px;
+    padding-bottom: 50px;
+    padding-right: 50px;
+}
